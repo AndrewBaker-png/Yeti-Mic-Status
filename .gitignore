@@ -1,0 +1,16 @@
+# macOS and Xcode user preferences
+.DS_Store
+xcuserdata/
+*.xcuserstate
+
+# Local builds and test output
+DerivedData/
+build/
+*.xcarchive
+*.xcresult
+
+# Local signing and configuration
+*.p12
+*.mobileprovision
+*.provisionprofile
+.env
