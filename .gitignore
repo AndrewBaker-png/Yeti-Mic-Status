@@ -8,6 +8,9 @@ DerivedData/
 build/
 *.xcarchive
 *.xcresult
+/Windows/*.exe
+/Windows/*.log
+/Windows/*.lnk
 
 # Local signing and configuration
 *.p12
